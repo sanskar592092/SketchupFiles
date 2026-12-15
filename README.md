@@ -12,12 +12,15 @@ Not everyone can visit a campus in person. Distance, cost, time, and physical ac
 4. **Rendering**: brought everything into Enscape to build the full 3D campus scene with terrain, buildings, and surroundings.
 
 # 🖼️ Results
-Campus Overview Videos
-[Video 1](https://drive.google.com/file/d/1xq7EMW9NZ4CqLIcVXXKI2Xw9wlg_4CFn/view?usp=drive_link)
-[Video 2](https://drive.google.com/file/d/1ywTTOlTOT55deoxm8oYnJvwxvOtW-Ksp/view?usp=drive_link)
-[Video 3](https://drive.google.com/file/d/1OzGoo9TC3rmwXQe_mzaouVzNnUeS7R5d/view?usp=drive_link)
-[Video 4](https://drive.google.com/file/d/1SJVT6sffj4iQuwyBsu4ZiB6akcEyJHjw/view?usp=drive_link)
-[Video 5](https://drive.google.com/file/d/1Pk4AoTixY1xZqdi_NccYrzozOfgGpqhJ/view?usp=drive_link)
+# Campus Overview Photos
+![Main Gate](https://drive.google.com/file/d/1XPXEu_lBJ12JhSm7GKAlU78pzqSt4VvY/view?usp=drive_link)
+![Hostel Overview](https://drive.google.com/file/d/1wfO3CaMLQi1Vb7Dbu4_weg9hi5_SWZBF/view?usp=drive_link)
+# Campus Overview Videos
+* [Video 1](https://drive.google.com/file/d/1xq7EMW9NZ4CqLIcVXXKI2Xw9wlg_4CFn/view?usp=drive_link)
+* [Video 2](https://drive.google.com/file/d/1ywTTOlTOT55deoxm8oYnJvwxvOtW-Ksp/view?usp=drive_link)
+* [Video 3](https://drive.google.com/file/d/1OzGoo9TC3rmwXQe_mzaouVzNnUeS7R5d/view?usp=drive_link)
+* [Video 4](https://drive.google.com/file/d/1SJVT6sffj4iQuwyBsu4ZiB6akcEyJHjw/view?usp=drive_link)
+* [Video 5](https://drive.google.com/file/d/1Pk4AoTixY1xZqdi_NccYrzozOfgGpqhJ/view?usp=drive_link)
 
 # 🌍 Accessibility & Impact
 * Lets prospective students and parents explore the campus remotely
